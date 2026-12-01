@@ -2,43 +2,39 @@
 
 ## Project Structure
 project/
-├── preprocess/
-│   ├── __init__.py
-│   ├── preprocess_code.py       # NSL-KDD preprocessing pipeline
-│   ├── preprocess_load.py       # NSL-KDD train/test loaders
-│   └── preprocesscic.py         # CIC-IDS-2017 preprocessing pipeline + loaders
-├── NSLKDD-code/
-│   ├── main_random_forest.py
-│   ├── train_random_forest.py
-│   ├── xgboost.py
-│   ├── feature_importance.py
-│   ├── PCA_Analysis.py
-│   ├── kmeans_on_PCA.py
-│   ├── pam_clustering.py
-│   ├── run_pam.py
-│   ├── tsne.py
-│   └── random_forest.pkl         # saved NSL RF model
-├── CIC-code/
-│   ├── main_random_forest.py
-│   ├── train_random_forest_CIC.py
-│   ├── xgboost_CIC.py
-│   ├── feature_importance_CIC.py
-│   ├── PCA_Analysis_CIC.py
-│   ├── kmeans_on_PCA_CIC.py
-│   ├── pam_clustering_CIC.py
-│   ├── run_pam_CIC.py
-│   ├── tsne_CIC.py
-│   └── random_forest_cic.pkl 
-├── data/
-│   ├── NSLKDD/
-│   │   ├── KDDTrain+.txt
-│   │   └── KDDTest+.txt
-│   └── cicids2017/
-│       └── *.csv
-
+- preprocess
+  - __init__.py
+  - preprocess_code.py       # NSL-KDD preprocessing pipeline
+  - preprocess_load.py       # NSL-KDD train/test loaders
+  - preprocesscic.py         # CIC-IDS-2017 preprocessing pipeline + loaders
+- NSLKDD-code/
+  - main_random_forest.py
+  - train_random_forest.py
+  - xgboost.py
+  - feature_importance.py
+  - PCA_Analysis.py
+  - kmeans_on_PCA.py
+  - pam_clustering.py
+  - run_pam.py
+  - tsne.py
+  - random_forest.pkl         # saved NSL RF model
+- CIC-code/
+  - main_random_forest.py
+  - train_random_forest_CIC.py
+  - xgboost_CIC.py
+  - feature_importance_CIC.py
+  - PCA_Analysis_CIC.py
+  - kmeans_on_PCA_CIC.py
+  - pam_clustering_CIC.py
+  - run_pam_CIC.py
+  - tsne_CIC.py
+  - random_forest_cic.pkl 
+- data/
+  - NSLKDD/
+  - cicids2017/
 
 ## Dataset Setup
-NSL-KDD: KDDTrain.txt+ & KDDTest+.txt are located in data/NSLKDD
+NSL-KDD: KDDTrain.txt+ & KDDTest+.txt download from: https://ieee-dataport.org/documents/nsl-kdd-0
 CIC-IDS-2017: Download the day-CSVs from: https://www.kaggle.com/datasets/chethuhn/network-intrusion-dataset
 **Please place CIC CSVs in data/cicids2017/**
 
